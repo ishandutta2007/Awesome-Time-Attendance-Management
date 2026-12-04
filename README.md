@@ -1,6 +1,14 @@
-# Awesome-Time-Attendance-Management
+# ⏱️ Awesome-Time-Attendance-Management
 
-## Top Time & Attendance Management Tools Ecosystem
+![Awesome-Time-Attendance-Management Banner](assets/banner.svg)
+
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+## 🌐 Top Time & Attendance Management Tools Ecosystem
 
 
 
@@ -28,229 +36,92 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🧑‍💻 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global Time & Attendance Management software market is valued at approximately **$3.5 billion to $4.65 billion** in 2026 (growing at a 6%–9% CAGR). Overall, the sector is **fragmented at the SMB level**—with thousands of regional and niche vendors addressing local labor and tax rules—while **moderately concentrated at the enterprise level**, where major HCM and payroll suites (such as ADP, UKG, and Intuit) capture a large share of high-value contracts by bundling time tracking with payroll.
 
-- [Disclaimer](#disclaimer)
+## ☁️ SaaS/Hosted Platforms
 
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[ADP SecurTime](https://adp.com)** | Cloud-based time and attendance management system offering biometric integration, mobile geolocation punches, shift rostering, and automated payroll sync. | **~$5–$10/employee/mo** (add-on to RUN Powered by ADP) | **No standalone free trial** (guided sales demos only; occasional 3–6 mo payroll promos) | **~$21.9B** annual revenue (FY2026) |
+| **[TSheets (QuickBooks Time)](https://intuit.com)** | Mobile and kiosk time-tracking software offering GPS geofencing, photo capture clock-ins, overtime alerts, and direct QuickBooks payroll sync. | **$20/user/mo** + base fee (Premium) | **30-day free trial** (full Premium/Elite access; no permanent free tier) | **~$21.45B** annual revenue (Intuit, FY2026) |
+| **[UKG Dimensions (UKG Pro WFM)](https://ukg.com)** | Enterprise workforce management suite featuring AI-powered labor forecasting, hardware time clocks, complex shift scheduling, and compliance automation. | **~$20–$26+/employee/mo** (modular enterprise WFM) | **No free trial** (guided product tours & custom demos only) | **~$4.7B** annual revenue ($22B valuation) |
+| **[Kronos (Workforce Central)](https://ukg.com)** | Industry-pioneering timekeeping and attendance ecosystem renowned for rugged enterprise time clocks, union pay rules, and absence management. | **~$20–$26+/employee/mo** (modular enterprise WFM) | **No free trial** (guided product tours & custom demos only) | **~$4.7B** annual revenue ($22B valuation, UKG) |
+| **[Replicon](https://replicon.com)** | Global time intelligence and attendance management platform with configurable pay/overtime rule engines, compliance tracking, and ERP connectors. | **$6/user/mo** (basic Time & Attendance) | **No permanent free tier** (14-day trial on select plans / live demos) | **~$115M–$225M** est. ARR ($447.5M acquisition by Roper/Deltek) |
+| **[Deputy](https://deputy.com)** | Shift scheduling and attendance platform providing tablet kiosk clock-ins, facial verification, meal/rest break compliance, and timesheet approvals. | **$3.50–$5.00/user/mo** (Lite / Scheduling & Time) | **30-day free trial** (Core plan features, no credit card required) | **~$100M** ARR ($1.1B+ valuation) |
+| **[Hubstaff](https://hubstaff.com)** | Distributed and field workforce management platform combining automated time tracking, GPS job-site geofences, attendance alerts, and payouts. | **$4.99/seat/mo** (Starter, billed annually) | **Free forever for 1 user** (up to 3 clients, 100 screenshots/mo; 14-day trial for paid tiers) | **~$33M–$56M** est. annual revenue |
+| **[Time Doctor](https://timedoctor.com)** | Automated time tracking and workforce analytics platform monitoring shift adherence, desktop work sessions, and break durations for remote teams. | **$5.90/user/mo** (Basic, billed annually) | **14-day free trial** (full Premium features, no credit card required; no free tier) | **~$35M** est. ARR |
+| **[When I Work](https://wheniwork.com)** | Employee scheduling and time-clock app enabling hourly teams to clock in via mobile or terminal, manage shift swaps, and control overtime. | **$2.50/user/mo** (Essentials, single location) | **14-day free trial** (full features, no credit card required; no free tier) | **~$8M–$35M** est. ARR ($1.1B valuation) |
+| **[Clockify](https://clockify.me)** | Cloud time tracker and shared kiosk attendance app supporting PIN punch-ins, timesheet approvals, PTO tracking, and payroll export reports. | **$3.99/seat/mo** (Basic, billed annually) | **Free forever up to 5 users** (unlimited tracking, 31-day report history, PDF export only) | **~$19M–$26.4M** est. annual revenue (CAKE.com) |
 
 
-## SaaS/Hosted Platforms
 
 
 
-- **[ADP SecurTime](https://adp.com)**  
+## 🧑‍💻 Open-Source GitHub Projects
 
-  Cloud-based time and attendance management system offering biometric integration, mobile geolocation punches, shift rostering, and automated payroll sync.
-
-
-
-- **[UKG Dimensions (UKG Pro WFM)](https://ukg.com)**  
-
-  Enterprise workforce management suite featuring AI-powered labor forecasting, hardware time clocks, complex shift scheduling, and compliance automation.
-
-
-
-- **[Kronos (Workforce Central)](https://ukg.com)**  
-
-  Industry-pioneering timekeeping and attendance ecosystem renowned for rugged enterprise time clocks, union pay rules, and absence management.
-
-
-
-- **[Deputy](https://deputy.com)**  
-
-  Shift scheduling and attendance platform providing tablet kiosk clock-ins, facial verification, meal/rest break compliance, and timesheet approvals.
-
-
-
-- **[When I Work](https://wheniwork.com)**  
-
-  Employee scheduling and time-clock app enabling hourly teams to clock in via mobile or terminal, manage shift swaps, and control overtime.
-
-
-
-- **[TSheets (QuickBooks Time)](https://intuit.com)**  
-
-  Mobile and kiosk time-tracking software offering GPS geofencing, photo capture clock-ins, overtime alerts, and direct QuickBooks payroll sync.
-
-
-
-- **[Clockify](https://clockify.me)**  
-
-  Cloud time tracker and shared kiosk attendance app supporting PIN punch-ins, timesheet approvals, PTO tracking, and payroll export reports.
-
-
-
-- **[Hubstaff](https://hubstaff.com)**  
-
-  Distributed and field workforce management platform combining automated time tracking, GPS job-site geofences, attendance alerts, and payouts.
-
-
-
-- **[Replicon](https://replicon.com)**  
-
-  Global time intelligence and attendance management platform with configurable pay/overtime rule engines, compliance tracking, and ERP connectors.
-
-
-
-- **[Time Doctor](https://timedoctor.com)**  
-
-  Automated time tracking and workforce analytics platform monitoring shift adherence, desktop work sessions, and break durations for remote teams.
-
-
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Frappe HR (ERPNext Time & Attendance)](https://github.com)**  
-
-  Comprehensive open-source HR and payroll system supporting employee check-in/out logs, shift-based auto-attendance, geolocation punches, and salary slip processing.
-
-
-
-- **[Biometric Attendance Sync Tool (Frappe)](https://github.com)**  
-
-  Open-source Python utility that pulls real-time punch logs from ZKTeco and compatible biometric attendance terminals directly into Frappe HR / ERPNext.
-
-
-
-- **[Odoo (Attendance, Planning & Timesheets)](https://github.com)**  
-
-  Modular open-source ERP featuring PIN/RFID badge kiosk clock-ins, geolocation check-ins, visual shift planning, leave management, and payroll sync.
-
-
-
-- **[Horilla](https://github.com)**  
-
-  Modern open-source Django HRMS with full clock-in/clock-out attendance tracking, late-come/early-out validation, rotating shifts, and payroll integration.
-
-
-
-- **[OpenHRMS](https://github.com)**  
-
-  Open-source human resource management suite extending Odoo with biometric terminal integrations, shift attendance tracking, and overtime rules.
-
-
-
-- **[OrangeHRM](https://github.com)**  
-
-  Established open-source HRIS offering web punch-in/punch-out attendance records, configurable work-week schedules, leave entitlements, and attendance reports.
-
-
-
-- **[Sentrifugo](https://github.com)**  
-
-  Free, configurable open-source Human Resource Management System featuring holiday calendars, leave/absence management, and employee attendance tracking.
-
-
-
-- **[IceHrm](https://github.com)**  
-
-  Open-source employee management and HRIS platform with dedicated modules for daily attendance punch logs, overtime tracking, and PTO balances.
-
-
-
-- **[Kimai](https://github.com)**  
-
-  Leading open-source web-based time and attendance tracker featuring multi-user roles, working-time quotas, weekly approvals, and REST APIs.
-
-
-
-- **[Solidtime](https://github.com)**  
-
-  Modern open-source time tracker built with Laravel and Vue/TypeScript offering team workspaces, work-hour timers, and clean attendance/project reporting.
-
-
-
-- **[Anuko Time Tracker](https://github.com)**  
-
-  Established open-source web time and attendance platform supporting team punch logs, manager approvals, monthly hour quotas, and payroll exports.
-
-
-
-- **[TimeOff.Management](https://github.com)**  
-
-  Self-hosted open-source employee absence, sick leave, and PTO tracking system essential for monitoring daily attendance and workforce availability.
-
-
-
-- **[Jorani](https://github.com)**  
-
-  Dedicated open-source leave and overtime management system built for small and medium organizations with multi-step approvals and balance reports.
-
-
-
-- **[Timefold Solver (Employee Shift Rostering)](https://github.com)**  
-
-  Open-source AI constraint solver in Java and Python with built-in models for automated shift scheduling, labor-law rest periods, and skill coverage.
-
-
-
-- **[Timeclock (Kiosk & Punch Card Apps)](https://github.com)**  
-
-  Community open-source web and tablet kiosk applications supporting PIN, RFID badge, and QR-code employee clock-in/clock-out collection.
-
-
-
-- **[Dolibarr ERP & CRM (HRM & Attendance)](https://github.com)**  
-
-  All-in-one open-source ERP including employee leave management, timesheets, expense reports, and workforce attendance administration.
-
-
-
-- **[ActivityWatch](https://github.com)**  
-
-  Privacy-first, cross-platform automated desktop time and attendance tracker that locally records active work sessions without cloud surveillance.
-
-
-
-- **[Traccar](https://github.com)**  
-
-  Open-source GPS tracking and geofencing platform useful for verifying mobile and field workforce attendance clock-ins at job sites.
-
-
-
-- **[n8n](https://github.com)**  
-
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub Repo stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code/open-source workflow automation tool used to send missed clock-in alerts, daily attendance summaries to Slack/Mattermost, and payroll exports.
 
+- **[Odoo (Attendance, Planning & Timesheets)](https://github.com/odoo/odoo)** [![GitHub Repo stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+  Modular open-source ERP featuring PIN/RFID badge kiosk clock-ins, geolocation check-ins, visual shift planning, leave management, and payroll sync.
 
-
-- **[Metabase](https://github.com)**  
-
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub Repo stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Open-source business intelligence platform used to build self-hosted punctuality, absenteeism, and overtime analytics dashboards over attendance databases.
 
+- **[Cal.com](https://github.com/calcom/cal.com)** [![GitHub Repo stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers)  
+  Open-source team availability management, shift slot booking, and calendar synchronization platform.
 
+- **[Appsmith](https://github.com/appsmithorg/appsmith)** [![GitHub Repo stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
+  Low-code platform for building custom supervisor attendance exception portals, punch correction forms, and live wallcharts.
 
-### Additional Strong Open-Source Options
+- **[ActivityWatch](https://github.com/ActivityWatch/activitywatch)** [![GitHub Repo stars](https://img.shields.io/github/stars/ActivityWatch/activitywatch?style=social&color=white)](https://github.com/ActivityWatch/activitywatch/stargazers)  
+  Privacy-first, cross-platform automated desktop time and attendance tracker that locally records active work sessions without cloud surveillance.
 
+- **[Google OR-Tools](https://github.com/google/or-tools)** [![GitHub Repo stars](https://img.shields.io/github/stars/google/or-tools?style=social&color=white)](https://github.com/google/or-tools/stargazers)  
+  Combinatorial optimization suite for solving complex workforce shift rostering, multi-location staffing, and labor allocation constraints.
 
+- **[Frappe HR (ERPNext Time & Attendance)](https://github.com/frappe/hrms)** [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  Comprehensive open-source HR and payroll system supporting employee check-in/out logs, shift-based auto-attendance, geolocation punches, and salary slip processing.
 
-- **[Google OR-Tools](https://github.com)** for solving complex workforce shift rostering, multi-location staffing, and labor allocation constraints.
+- **[Traccar](https://github.com/traccar/traccar)** [![GitHub Repo stars](https://img.shields.io/github/stars/traccar/traccar?style=social&color=white)](https://github.com/traccar/traccar/stargazers)  
+  Open-source GPS tracking and geofencing platform useful for verifying mobile and field workforce attendance clock-ins at job sites.
 
-- **[Cal.com](https://github.com)** for open-source team availability management, shift slot booking, and calendar synchronization.
+- **[Dolibarr ERP & CRM (HRM & Attendance)](https://github.com/Dolibarr/dolibarr)** [![GitHub Repo stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+  All-in-one open-source ERP including employee leave management, timesheets, expense reports, and workforce attendance administration.
 
-- **[eHour](https://github.com)** for consultancy-focused employee work-hour tracking, utilization reporting, and quota management.
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub Repo stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+  Self-hosted, multi-user web-based time-tracking and attendance system with project timesheets, overtime reporting, and exportable payroll summaries.
 
-- **[Appsmith](https://github.com)** for building custom supervisor attendance exception portals, punch correction forms, and live wallcharts.
+- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub Repo stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+  Modern open-source Django HRMS with full clock-in/clock-out attendance tracking, late-come/early-out validation, rotating shifts, and payroll integration.
 
-- **[Nextcloud Calendar](https://github.com)** for self-hosted CalDAV team Out-of-Office (OOO) and regional holiday calendar feeds.
+- **[Nextcloud Calendar](https://github.com/nextcloud/calendar)** [![GitHub Repo stars](https://img.shields.io/github/stars/nextcloud/calendar?style=social&color=white)](https://github.com/nextcloud/calendar/stargazers)  
+  Self-hosted CalDAV team Out-of-Office (OOO) and regional holiday calendar feeds.
 
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub Repo stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+  Established open-source HRIS offering web punch-in/punch-out attendance records, configurable work-week schedules, leave entitlements, and attendance reports.
 
+- **[TimeOff.Management](https://github.com/timeoff-management/timeoff-management-application)** [![GitHub Repo stars](https://img.shields.io/github/stars/timeoff-management/timeoff-management-application?style=social&color=white)](https://github.com/timeoff-management/timeoff-management-application/stargazers)  
+  Open-source absence, PTO, and leave management web application with team wallcharts, approval workflows, and public holiday calendars.
+
+- **[Biometric Attendance Sync Tool (Frappe)](https://github.com/frappe/biometric-attendance-sync-tool)** [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/biometric-attendance-sync-tool?style=social&color=white)](https://github.com/frappe/biometric-attendance-sync-tool/stargazers)  
+  Open-source Python utility that pulls real-time punch logs from ZKTeco and compatible biometric attendance terminals directly into Frappe HR / ERPNext.
 
 **Frameworks for building custom systems**: Combine **Frappe HR** or **Odoo** (kiosk/biometric attendance, shifts & payroll), **Biometric Attendance Sync Tool** (ZKTeco/hardware terminal integration), **TimeOff.Management** (leave & absence tracking), and **n8n + Metabase** (missed-punch alerts & attendance analytics) for a complete open-source Time & Attendance Management stack.
 
-
-
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -268,7 +139,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -282,6 +153,18 @@ Star the repo if you find it useful!
 
 ---
 
+## ⭐ Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Time-Attendance-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Time-Attendance-Management&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Time-Attendance-Management**! 🙏  
+If you find this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your People Ops, HRIS, or engineering teams
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
 **Made for People Ops teams, payroll administrators, operations managers, and HRIS engineers.**
